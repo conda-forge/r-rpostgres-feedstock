@@ -1,4 +1,4 @@
-{% set version = "1.4.10" %}
+{% set version = "1.5.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/RPostgres_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/RPostgres/RPostgres_{{ version }}.tar.gz
-  sha256: f73424438dbab7eb94e75b0732d62e7d25dd52040cac99b07b9c71f0a1fd03e9
+  sha256: c2bd0c6155fb7ec07ebcaf09ad2d59e9b74dfcc5ddb84760cb6941d208b32fdf
 
 build:
   number: 0
