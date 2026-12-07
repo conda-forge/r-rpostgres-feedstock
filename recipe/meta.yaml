@@ -12,7 +12,7 @@ source:
   sha256: c2bd0c6155fb7ec07ebcaf09ad2d59e9b74dfcc5ddb84760cb6941d208b32fdf
 
 build:
-  number: 0
+  number: 1
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
   rpaths:
